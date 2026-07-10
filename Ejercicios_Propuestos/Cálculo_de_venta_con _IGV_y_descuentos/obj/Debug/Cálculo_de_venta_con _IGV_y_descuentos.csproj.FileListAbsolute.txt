@@ -1,0 +1,7 @@
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\bin\Debug\Cálculo_de_venta_con _IGV_y_descuentos.exe.config
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\bin\Debug\Cálculo_de_venta_con _IGV_y_descuentos.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\bin\Debug\Cálculo_de_venta_con _IGV_y_descuentos.pdb
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\obj\Debug\Cálculo_de_venta_con _IGV_y_descuentos.csproj.AssemblyReference.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\obj\Debug\Cálculo_de_venta_con _IGV_y_descuentos.csproj.CoreCompileInputs.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\obj\Debug\Cálculo_de_venta_con _IGV_y_descuentos.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Cálculo_de_venta_con _IGV_y_descuentos\obj\Debug\Cálculo_de_venta_con _IGV_y_descuentos.pdb

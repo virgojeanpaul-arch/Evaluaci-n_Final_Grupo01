@@ -1,0 +1,7 @@
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\bin\Debug\Sistema_de_pago_de_planilla.exe.config
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\bin\Debug\Sistema_de_pago_de_planilla.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\bin\Debug\Sistema_de_pago_de_planilla.pdb
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\obj\Debug\Sistema_de_pago_de_planilla.csproj.AssemblyReference.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\obj\Debug\Sistema_de_pago_de_planilla.csproj.CoreCompileInputs.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\obj\Debug\Sistema_de_pago_de_planilla.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_Final\Ejercicios_Propuestos\Sistema_de_pago_de_planilla\obj\Debug\Sistema_de_pago_de_planilla.pdb
